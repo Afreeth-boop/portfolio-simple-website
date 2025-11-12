@@ -1,0 +1,102 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    font-family: "Young Serif", serif;
+}
+.container{
+    padding: 50px;
+}
+.selection-one{
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+.selection-one__contact{
+    background-color: orangered;
+    color: white;
+    text-decoration: none;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    display: inline-block;
+    margin-top: 10px;
+
+}
+.selection-one__name{
+    font-size: 60px;
+
+}
+.selecion-tone__role{
+    font-size: 30px;
+    margin-top: 10px;
+}
+.selection-two, .selection-three, .selection-four, .selection-five{
+    margin-top: 20px;
+}
+.selection-two__desc, .selection-three__desc, .selection-four__desc, .selection-five__dec{
+    margin-top: 10px;
+}
+.selection-five{
+    background-color: black;
+    color: white;
+    padding: 20px;
+}
+.selection-five__title a{
+    color: skyblue;
+}
+.selection-three li, .selection-four li{
+    list-style: none;
+}
+.selection-three{
+    background-color: #6462fd;
+color: black;
+padding: 20px;
+display: inline-block;
+height: 200px;
+border-radius: 10px;
+vertical-align: top;
+
+}
+.selection-four{
+    background-color: #fe7517;
+    color: black;
+    padding: 20px;
+    display: inline-block;
+    height: 200px;
+    border-radius: 10px;
+    vertical-align: top;
+
+}
+.contact-form{
+    margin-top: 20px;
+}
+.contact-form__input, .contact-form__textarea, .contact-form__submit{
+    margin-top: 10px;
+}
+.contact-form__input{
+    padding: 10px;
+    border: none;
+    border-bottom: solid black 1px;
+}
+.contact-form__textarea{
+    padding: 10px;
+    border: none;
+    border: solid black 1px;
+    
+
+}
+.contact-form__submit{
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: orangered;
+    color: black;
+    border: none;
+}
+
+
+
